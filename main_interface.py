@@ -1,6 +1,6 @@
 # cd "C:\Users\Acer\Desktop\комп. проєкт"
 # streamlit run main_interface.py
-
+print("Hello workd")
 #interface
 import streamlit as st
 import pandas as pd
