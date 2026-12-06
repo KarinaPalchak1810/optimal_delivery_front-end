@@ -31,7 +31,7 @@ def read_file(file_path):
                 address = address.lstrip('м. ')
                 goods = goods.strip()
                 kg = kg.strip()
-                if check_existance_address(address):
+                if check_existance_address(address) and "Винники" in address:
                     result_address.append([[address],[goods],[kg]])
             else:
                 line = line.lstrip('#')
